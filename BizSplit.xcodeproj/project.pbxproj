@@ -1,0 +1,442 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B77BF74F1637FE6D2228568 /* SplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E1B540287C16E2EAA5C6DD /* SplitView.swift */; };
+		502B6B194699C452EACB3ADB /* Expense.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51AF32CE4DE2E151E72F305A /* Expense.swift */; };
+		7A522B03D27740F6AA745D1F /* BizSplitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DCC8647D69B6D59D1D65AA3 /* BizSplitApp.swift */; };
+		7F3965AF086CBF68DCAE7329 /* BizSplitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F64B78B9B339290CB0C4DDF /* BizSplitTests.swift */; };
+		B9746AE9C6DB9F0E6C064A8D /* FintechTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C2A6BEE33671C42F0AD36A8 /* FintechTheme.swift */; };
+		C35081C40272A97AB8814CC2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F4CD029C99A1D2D021A3D01 /* Assets.xcassets */; };
+		E445CB554D3AA5A788744AD1 /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357B2020BC63E461791492C6 /* Money.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A756E568109061C86930CBD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9881068A5CE268D77E0650E4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 287816C693BF68895DED7754;
+			remoteInfo = BizSplit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1F64B78B9B339290CB0C4DDF /* BizSplitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BizSplitTests.swift; sourceTree = "<group>"; };
+		357B2020BC63E461791492C6 /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+		51AF32CE4DE2E151E72F305A /* Expense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense.swift; sourceTree = "<group>"; };
+		556E77E4BA42363118C6AD41 /* BizSplit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BizSplit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		796BEFC070EEC205F8370CA4 /* BizSplitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BizSplitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C2A6BEE33671C42F0AD36A8 /* FintechTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FintechTheme.swift; sourceTree = "<group>"; };
+		8DCC8647D69B6D59D1D65AA3 /* BizSplitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BizSplitApp.swift; sourceTree = "<group>"; };
+		8F4CD029C99A1D2D021A3D01 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A9E1B540287C16E2EAA5C6DD /* SplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		236B38CD6B74F030CA71D038 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				556E77E4BA42363118C6AD41 /* BizSplit.app */,
+				796BEFC070EEC205F8370CA4 /* BizSplitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3FABC6DFC0769D024C7C761A = {
+			isa = PBXGroup;
+			children = (
+				9FBA42DE6683B75BA9AF2CFC /* BizSplit */,
+				E242D16DADAAFEB989DF7EB3 /* BizSplitTests */,
+				236B38CD6B74F030CA71D038 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		45CC42C93DAE9F9976C9521E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A9E1B540287C16E2EAA5C6DD /* SplitView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9FBA42DE6683B75BA9AF2CFC /* BizSplit */ = {
+			isa = PBXGroup;
+			children = (
+				8F4CD029C99A1D2D021A3D01 /* Assets.xcassets */,
+				8DCC8647D69B6D59D1D65AA3 /* BizSplitApp.swift */,
+				8C2A6BEE33671C42F0AD36A8 /* FintechTheme.swift */,
+				357B2020BC63E461791492C6 /* Money.swift */,
+				E232284D0A24BCF25CBA19AB /* Models */,
+				45CC42C93DAE9F9976C9521E /* Views */,
+			);
+			path = BizSplit;
+			sourceTree = "<group>";
+		};
+		E232284D0A24BCF25CBA19AB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				51AF32CE4DE2E151E72F305A /* Expense.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E242D16DADAAFEB989DF7EB3 /* BizSplitTests */ = {
+			isa = PBXGroup;
+			children = (
+				1F64B78B9B339290CB0C4DDF /* BizSplitTests.swift */,
+			);
+			path = BizSplitTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		287816C693BF68895DED7754 /* BizSplit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 001FFA0448E9F05F8383C984 /* Build configuration list for PBXNativeTarget "BizSplit" */;
+			buildPhases = (
+				D78E5E9A8C4A582F9A2471C1 /* Sources */,
+				A04BB5EDF6E987C92DE7979F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BizSplit;
+			packageProductDependencies = (
+			);
+			productName = BizSplit;
+			productReference = 556E77E4BA42363118C6AD41 /* BizSplit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		85F524AC537695258B025D94 /* BizSplitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC6912FAB672E6731490491C /* Build configuration list for PBXNativeTarget "BizSplitTests" */;
+			buildPhases = (
+				A1B7FB3C3922E815F32DA8AB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D2AD12150E7EA5ABB46BC887 /* PBXTargetDependency */,
+			);
+			name = BizSplitTests;
+			packageProductDependencies = (
+			);
+			productName = BizSplitTests;
+			productReference = 796BEFC070EEC205F8370CA4 /* BizSplitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9881068A5CE268D77E0650E4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					287816C693BF68895DED7754 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					85F524AC537695258B025D94 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 980C256282E84BB169F6ED58 /* Build configuration list for PBXProject "BizSplit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3FABC6DFC0769D024C7C761A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 236B38CD6B74F030CA71D038 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				287816C693BF68895DED7754 /* BizSplit */,
+				85F524AC537695258B025D94 /* BizSplitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A04BB5EDF6E987C92DE7979F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C35081C40272A97AB8814CC2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B7FB3C3922E815F32DA8AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F3965AF086CBF68DCAE7329 /* BizSplitTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D78E5E9A8C4A582F9A2471C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A522B03D27740F6AA745D1F /* BizSplitApp.swift in Sources */,
+				502B6B194699C452EACB3ADB /* Expense.swift in Sources */,
+				B9746AE9C6DB9F0E6C064A8D /* FintechTheme.swift in Sources */,
+				E445CB554D3AA5A788744AD1 /* Money.swift in Sources */,
+				0B77BF74F1637FE6D2228568 /* SplitView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D2AD12150E7EA5ABB46BC887 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 287816C693BF68895DED7754 /* BizSplit */;
+			targetProxy = A756E568109061C86930CBD0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2522145FCD22AC60E0F78D51 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.BizSplitTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BizSplit.app/BizSplit";
+			};
+			name = Debug;
+		};
+		35507693D57B63F7E95AFF8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.BizSplitTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BizSplit.app/BizSplit";
+			};
+			name = Release;
+		};
+		3C516F7DBF0E05C7875E90D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		61E42A0AD1A403D6E03C5092 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.bizsplit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AE7672925BDBC36D88A7B604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F704C8D450FC8DD08A70395D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.bizsplit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		001FFA0448E9F05F8383C984 /* Build configuration list for PBXNativeTarget "BizSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F704C8D450FC8DD08A70395D /* Debug */,
+				61E42A0AD1A403D6E03C5092 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		980C256282E84BB169F6ED58 /* Build configuration list for PBXProject "BizSplit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C516F7DBF0E05C7875E90D7 /* Debug */,
+				AE7672925BDBC36D88A7B604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC6912FAB672E6731490491C /* Build configuration list for PBXNativeTarget "BizSplitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2522145FCD22AC60E0F78D51 /* Debug */,
+				35507693D57B63F7E95AFF8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9881068A5CE268D77E0650E4 /* Project object */;
+}
